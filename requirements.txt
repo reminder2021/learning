@@ -1,0 +1,10 @@
+requests
+openai
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain
+langchain-openai
+chromadb
+sentence-transformers
